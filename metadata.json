@@ -1,0 +1,7 @@
+{
+  "name": "Mix Doces e Queijos",
+  "description": "O melhor dos queijos artesanais e doces mineiros agora em Araras. Sabor de fazenda direto para sua mesa.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
